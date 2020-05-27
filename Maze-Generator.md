@@ -1,12 +1,11 @@
 ## Overview
-In its first stage, the program collects and canonicalizes the input from the user. The user will specify whether they would like to generate a maze or solve one. When generating a maze, the user can specify the size, bias, algorithm, characters used to represent the walls of the maze in the output, as well as where to send the output.
+In the first release, Maze Generator collects and canonicalizes the input from the user for maze generation. When generating a maze, the user can specify the size, bias, algorithm, characters used to represent the walls of the maze in the output, as well as where to send the output (stdout or print to a file).
 
-The different algorithm options used for generating a maze are Recursive Backtracking, Randomized Kruskal’s, Wilson’s, Recursive Division, and Sidewinder.
+The different algorithm options used for generating a maze in the first release are Recursive Backtracking, and Sidewinder. The maze will be printed using ASCII form tile sets.
 
-If instead of providing console arguments, the user pipes a maze in on stdin or specifies a file path in the first argument, the program is instead to proceed in solve mode. This solution comes in the form of a set of '.' marking the path form entrance to exit. This solution is put on stdout.
+The second release will include the ability to solve a maze provided by the user as input. In this case, instead of providing console arguments, the user pipes a maze in on stdin or specifies a file path in the first argument. This maze solution will come in the form of a set of '.' marking the path form entrance to exit. This solution is put on stdout. Randomized Kruskal’s, Wilson’s, and Recursive Division algorithms will be added in the second release. It will be possible to get to solving a maze after generating it. The --solve or -s flag is used in this case. -i or --input points us to the file to read and implies -s, as does piping a maze in on stdin.
 
-In either generation or solving mode, the maze shall be printed in ASCII or Unicode form.
-
+The second release will include the ability to print Unicode form tile sets.
 ## Requirements
 ### Algorithm Sets
 ### Input Parameters
