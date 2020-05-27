@@ -1,4 +1,3 @@
-# Maze Generator
 ## Overview
 In its first stage, the program collects and canonicalizes the input from the user. The user will specify whether they would like to generate a maze or solve one. When generating a maze, the user can specify the size, bias, algorithm, characters used to represent the walls of the maze in the output, as well as where to send the output.
 
