@@ -10,6 +10,23 @@ In either generation or solving mode, the maze shall be printed in ASCII or Unic
 ## Requirements
 ### Algorithm Sets
 ### Input Parameters
+-w, --width
+    How many tiles across is the maze, default: 10
+
+-h, --height
+    How many tiles tall is the maze, default: 5
+
+-b, -bias
+    How biased is the maze: >1 more horizontal hallways, <1 more vertical hallways, default: 1.0
+
+-a, --alg, --algorithm
+Which algorithm to use, default: backtrack
+
+-t, --tileset
+    What characters to use to represent the walls of the maze in the output, default: hedge
+
+-o, --output
+    Where to send the output, default: stdout
 ### Tile Sets
 ### Outputs
 ## Release Plan
