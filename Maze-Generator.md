@@ -1,33 +1,47 @@
 ## Overview
-In the first release, Maze Generator collects and canonicalizes the input from the user for maze generation. When generating a maze, the user can specify the size, bias, algorithm, characters used to represent the walls of the maze in the output, as well as where to send the output (stdout or print to a file).
+This Maze Generator creates a maze with a specified size using a specified algorithm and displayed using a specified tile set as text.
 
-The different algorithm options used for generating a maze in the first release are Recursive Backtracking, and Sidewinder. The maze will be printed using ASCII form tile sets.
+The algorithms planned for the first release are recursive backtracking, and sidewinder
 
-The second release will include the ability to solve a maze provided by the user as input. In this case, instead of providing console arguments, the user pipes a maze in on stdin or specifies a file path in the first argument. This maze solution will come in the form of a set of '.' marking the path form entrance to exit. This solution is put on stdout. Randomized Kruskal’s, Wilson’s, and Recursive Division algorithms will be added in the second release. It will be possible to get to solving a maze after generating it. The --solve or -s flag is used in this case. -i or --input points us to the file to read and implies -s, as does piping a maze in on stdin.
+Planned future improvements include more generation modes, more tile sets, and the ability to solve a maze.
 
-The second release will include the ability to print Unicode form tile sets.
-## Requirements
-### Algorithm Sets
-### Input Parameters
--w, --width
-    How many tiles across is the maze, default: 10
+[comment]: <## Requirements>
+[comment]: <### Algorithm Sets>
+### Usage
+cmaze [OPTION]... [FILE]
 
--h, --height
-    How many tiles tall is the maze, default: 5
+## OPTION
 
--b, -bias
-    How biased is the maze: >1 more horizontal hallways, <1 more vertical hallways, default: 1.0
+| Short | Long        | Description                                                                   | Default        |
+|-------|-------------|-------------------------------------------------------------------------------|----------------|
+| -h    | --help      | print a help message                                                          |                |
+| -w    | --width     | How many tiles across is the maze                                             | 10             |
+| -h    | --height    | How many tiles tall is the maze                                               | 5              |
+| -b    | --bias      | How biased is the maze: >1 more horizontal hallways <1 more vertical hallways | 1.0            |
+| -a    | --alg<br>--algorithm       | Which algorithm to use                                         | backtrack 
+| -t    | --tileset   | What characters to use to represent the walls of the maze in the output       | hedge          |
+| -o    | --output    | Where to send the output                                                      | stdout is used |
+| -s    | --solve     | Solve the maze [NOT IMPLEMENTED]                                              |                |
+| -i    | --input     | Read stdin as FILE                                                            |                |
 
--a, --alg, --algorithm
-Which algorithm to use, default: backtrack
 
--t, --tileset
-    What characters to use to represent the walls of the maze in the output, default: hedge
+## FILE [NOT INPLEMENTED]
 
--o, --output
-    Where to send the output, default: stdout
-### Tile Sets
-### Outputs
+Where to read a maze from to be solved
+The presence of file implies -s and supersedes -w -h -b -a and -t 
+
+## Algorithms
+| Number | Name       | Description                                                                    |
+|--------|------------|--------------------------------------------------------------------------------|
+| 0      | backtrack  | A Randomized recursive depth first search maze generator                       |
+| 1      | sidewinder | A maze generator characterized by a long hallway at the north edge of the maze |
+
+## Tile Sets
+| Number | name    | tiles | Description                                         |
+|--------|---------|-------|-----------------------------------------------------|
+| 0      | hedge   | #     | # for walls, and space for non-walls                |
+| 1      | dungeon | \|-   | \| for North-South walls, and - for all other walls |
+
 ## Release Plan
 ### 1.0
 * Generation mode must be present
