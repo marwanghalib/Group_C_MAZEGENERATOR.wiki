@@ -22,7 +22,7 @@ cmaze [OPTION]... [FILE]
 | -t    | --tileset   | What characters to use to represent the walls of the maze in the output       | hedge          |
 | -o    | --output    | Where to send the output                                                      | stdout is used |
 | -s    | --solve     | Solve the maze [NOT IMPLEMENTED]                                              |                |
-| -i    | --input     | Read stdin as FILE                                                            |                |
+| -i    | --input     | Read stdin as FILE [NOT IMPLEMENTED]                                          |                |
 
 
 ## FILE [NOT INPLEMENTED]
