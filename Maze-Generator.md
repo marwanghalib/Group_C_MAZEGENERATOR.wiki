@@ -43,7 +43,7 @@ The presence of file implies -s and supersedes -w -h -b -a and -t
 | 1      | dungeon | \|-   | \| for North-South walls, and - for all other walls |
 
 ## Release Plan
-### 1.0
+### 0.1
 * Generation mode must be present
 * Recursive Backtracking algorithm and one other must be present
 * Size selection must be fully implemented
@@ -52,7 +52,7 @@ The presence of file implies -s and supersedes -w -h -b -a and -t
 * Hedge and dungeon tile set must be present
 * Bias should be implemented
 * Should fail gracefully on invalid or unexpected input.
-### 2.0
+### 1.0
 * All algorithms must be present
 * Size, bias, and tile set must be implemented
 * All mazes must be solvable
