@@ -62,3 +62,9 @@ The presence of file implies -s and supersedes -w -h -b -a and -t
 * Be able to load a text file containing a maze for solve mode
 * Be able to save to a file instead of printing to stdout with -o
 * Have a fully detailed --help option
+
+## Planned Design
+
+![Flow chart describing the general flow through the program](https://imgur.com/zKyRkZy.png)
+
+Blue is not planned for V0.1
