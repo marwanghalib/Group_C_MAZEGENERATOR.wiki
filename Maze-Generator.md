@@ -12,18 +12,18 @@ cmaze [OPTION]... [FILE]
 
 ## OPTION
 
-| Short | Long        | Description                                                                   | Default        |
-|-------|-------------|-------------------------------------------------------------------------------|----------------|
-| -h    | --help      | print a help message                                                          |                |
-|       | --width     | How wide is the maze                                                          | 10             |
-|       | --height    | How tall is the maze                                                          | 5              |
-| -s    | --size      | how wide and tall is the maze                                                 | 10 5           |
-| -b    | --bias      | How biased is the maze: >1 more horizontal hallways <1 more vertical hallways | 1.0            |
-| -a    | --alg<br>--algorithm       | Which algorithm to use                                         | backtrack      |
-| -t    | --tileset   | What characters to use to represent the walls of the maze in the output       | hedge          |
-| -o    | --output    | Where to send the output                                                      | stdout is used |
-|       | --solve     | Solve the maze [NOT IMPLEMENTED]                                              |                |
-| -i    | --input     | Read stdin as FILE [NOT IMPLEMENTED]                                          |                |
+| Short | Long        | Description                                                                   | Default        | Arguments |
+|-------|-------------|-------------------------------------------------------------------------------|----------------|-----------|
+| -h    | --help      | print a help message                                                          |                | 0         |
+|       | --width     | How wide is the maze                                                          | 10             | 1         |
+|       | --height    | How tall is the maze                                                          | 5              | 1         |
+| -s    | --size      | how wide and tall is the maze                                                 | 10 5           | 2         |
+| -b    | --bias      | How biased is the maze: >1 more horizontal hallways <1 more vertical hallways | 1.0            | 1         |
+| -a    | --alg<br>--algorithm       | Which algorithm to use                                         | backtrack      | 1         |
+| -t    | --tileset   | What characters to use to represent the walls of the maze in the output       | hedge          | 1         |
+| -o    | --output    | Where to send the output                                                      | stdout is used | 1         |
+|       | --solve     | Solve the maze [NOT IMPLEMENTED]                                              |                | 0         |
+| -i    | --input     | Read stdin as FILE [NOT IMPLEMENTED]                                          |                | 1         |
 
 
 ## FILE [NOT INPLEMENTED]
