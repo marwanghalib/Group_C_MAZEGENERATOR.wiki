@@ -15,13 +15,14 @@ cmaze [OPTION]... [FILE]
 | Short | Long        | Description                                                                   | Default        |
 |-------|-------------|-------------------------------------------------------------------------------|----------------|
 | -h    | --help      | print a help message                                                          |                |
-| -w    | --width     | How many tiles across is the maze                                             | 10             |
-| -h    | --height    | How many tiles tall is the maze                                               | 5              |
+|       | --width     | How wide is the maze                                                          | 10             |
+|       | --height    | How tall is the maze                                                          | 5              |
+| -s    | --size      | how wide and tall is the maze                                                 | 10 5           |
 | -b    | --bias      | How biased is the maze: >1 more horizontal hallways <1 more vertical hallways | 1.0            |
-| -a    | --alg<br>--algorithm       | Which algorithm to use                                         | backtrack 
+| -a    | --alg<br>--algorithm       | Which algorithm to use                                         | backtrack      |
 | -t    | --tileset   | What characters to use to represent the walls of the maze in the output       | hedge          |
 | -o    | --output    | Where to send the output                                                      | stdout is used |
-| -s    | --solve     | Solve the maze [NOT IMPLEMENTED]                                              |                |
+|       | --solve     | Solve the maze [NOT IMPLEMENTED]                                              |                |
 | -i    | --input     | Read stdin as FILE [NOT IMPLEMENTED]                                          |                |
 
 
